@@ -55,5 +55,5 @@ I may update this policy. The date at the top shows the latest version. Material
 
 ## Contact
 
-[YOUR FULL NAME]
-[YOUR CONTACT EMAIL]
+[MOHAMMED FAIZAN SHARIFF]
+[mrfaizanshariff@gmail.com]
